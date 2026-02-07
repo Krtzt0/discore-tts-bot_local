@@ -1,0 +1,6 @@
+discord.py
+gTTS
+PyNaCl
+langdetect
+pyinstaller
+dotenv
